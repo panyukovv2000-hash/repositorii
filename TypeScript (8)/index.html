@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="product-form">
+      <label for="product-name">Название</label>
+      <input id="product-name" name="name" type="text" required><br>
+
+      <label for="product-category">Категория</label>
+      <select id="product-category" name="category">
+        <option value="Периферия">Периферия</option>
+        <option value="Мониторы">Мониторы</option>
+        <option value="Аксессуары">Аксессуары</option>
+      </select><br>
+
+      <label for="product-price">Цена</label>
+      <input id="product-price" name="price" type="number" step="any" min="0.01" required><br>
+
+      <label for="product-quantity">Количество</label>
+      <input id="product-quantity" name="quantity" type="number" step="1" min="1" required><br>
+
+      <label for="product-featured">
+        <input id="product-featured" name="featured" type="checkbox">
+        Рекомендуемый товар
+      </label>
+
+      <button id="submit-btn" type="submit">Добавить</button>
+    </form>
+    <label for="category-filter">Фильтр по категории</label>
+    <select id="category-filter">
+      <option value="ALL">Все</option>
+      <option value="Периферия">Периферия</option>
+      <option value="Мониторы">Мониторы</option>
+      <option value="Аксессуары">Аксессуары</option>
+    </select>
+    <p id="items-count">Товаров: 0</p>
+    <p id="total-cost">Общая стоимость: 0</p>
+    <ul id="product-list"></ul>
+    <script src="dist/main.js" defer></script>
+</body>
+</html>

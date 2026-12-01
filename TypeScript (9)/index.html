@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="load-btn" type="button">Загрузить задачи</button><br>
+    <button id="cancel-btn" type="button">Отменить</button><br>
+
+    <select id="status-filter">
+      <option value="all">Все</option>
+      <option value="completed">Завершённые</option>
+      <option value="active">Незавершённые</option>
+    </select>
+
+    <p id="status-message">Ожидание запуска</p>
+    <ul id="tasks-list"></ul>
+    
+    <script src="dist/main.js" defer></script>
+</body>
+</html>
